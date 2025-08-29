@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payoo Mobile App-home</title>
+
+
+     <!-- DaisyUI cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <!-- Tailwind cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- CSS file link --> 
+    <link rel="stylesheet" href="Styles/payoo.css">
+
+    <!-- Icons -->
+    <script src="https://kit.fontawesome.com/fef8f0da43.js" crossorigin="anonymous"></script>
+
+
+</head>
+<body class="outfit_font bg-[#f4f5f7] h-[200vh]">
+
+<!-- ***************************************************** -->
+ <div class="bg-white max-w-lg mx-auto p-[24px] rounded-b-[20px] ">
+<div class=" flex justify-between max-w-lg mx-auto border-b-1 border-[#dbd6d6] mt-[44px]">
+    <div class=" flex">
+      <img class="w-[55px] mr-[8px]" src="assets/Group.png" alt="">
+        
+      <div>
+        <h4 class="font-extrabold text-[18px]">$ <span id="available_bal">45000</span></h4>
+        <p class="font-normal text-[14px] mb-[11px] text-[#999595]">Available Balance</p>
+      </div>
+    </div>
+
+    <div id="btnLogout" class="pt-[10px] pb-[10px]">
+      <button class="btn bg-white font-normal text-[14px] text-[#999595]"><i class="fa-solid fa-arrow-right-from-bracket rotate-180 text-gray-500"></i>Log Out</button>
+    </div>
+</div>
+
+
+<!-- ***************************************************** -->
+  <div class=" max-w-lg mx-auto mb-[40px]">   <!--mobile screen er jnno flex na kore evabe middle e ana e perfect-->
+  <h2 class="font-bold text-[24px] mb-[12px] mt-[32px]">🔥 Welcome to Payooo!</h2>
+  <p class="font-normal text-[16px] text-[#999595]">Enjoy easy and convenient financial services with us. <br> Cashout charge is low and </p>
+</div>
+
+
+
+<!-- ***************************************************** -->
+ <div class="grid grid-cols-3 gap-[16.5px] max-w-lg mx-auto  rounded-b-[30px]">
+
+  <div id="addMnyBtn" class="tggBtnClr rounded-[12px]  border-gray-200 text-center pt-[20px] pb-[20px] pl-[20px] pr-[20px] border-1">
+    <img class="mx-auto" src="assets/wallet1.png" alt="">
+    <p class="font-normal text-[14px] text-[#999595]">Add Money</p>
+  </div>
+ 
+  <div id="cashOutBtn" class="tggBtnClr rounded-[12px] border-1 border-gray-200 text-center pt-[20px] pb-[20px] pl-[20px] pr-[20px]">
+    <img class="mx-auto" src="assets/send1.png" alt="">
+    <p class="font-normal text-[14px] text-[#999595]">Cashout</p>
+  </div>
+ 
+  <div id="transferBtn" class="tggBtnClr rounded-[12px] border-1 border-gray-200 text-center pt-[20px] pb-[20px] pl-[20px] pr-[20px]">
+    <img class="mx-auto" src="assets/money1.png" alt="">
+    <p class="font-normal text-[14px] text-[#999595]">Transfer Money</p>
+  </div>
+ 
+  <div id="getBnsBtn" class="tggBtnClr rounded-[12px] border-1 border-gray-200 text-center pt-[20px] pb-[20px] pl-[20px] pr-[20px]">
+    <img class="mx-auto" src="assets/bonus1.png" alt="">
+    <p class="font-normal text-[14px] text-[#999595]">Get Bonus</p>
+  </div>
+ 
+  <div id="payBtn" class="tggBtnClr rounded-[12px] border-1 border-gray-200 text-center pt-[20px] pb-[20px] pl-[20px] pr-[20px]">
+    <img class="mx-auto" src="assets/purse1.png" alt="">
+    <p class="font-normal text-[14px] text-[#999595]">Pay Bill</p>
+  </div>
+ 
+  <div id="transBtn" class="tggBtnClr rounded-[12px] border-1 border-gray-200 text-center pt-[20px] pb-[20px] pl-[20px] pr-[20px]">
+    <img class="mx-auto" src="assets/transaction1.png" alt="">
+    <p class="font-normal text-[14px] text-[#999595]">Transactions</p>
+  </div>
+ </div>
+ </div>
+ 
+
+
+
+<!-- *************************************************** -->
+  <!-- <div class=" mt-[32px] max-w-lg mx-auto flex justify-between pl-[24px] pr-[24px]">
+    <h2 class="font-semibold text-[18px]">Latest Payment</h2>
+    <p class="font-normal text-[14px] text-[#999595]">View All</p>
+  </div> -->
+
+
+
+
+<!-- ALL FORM SECTIONS -->
+
+  <!-- *******ADD Money Form -->
+<div>
+<div class="formTggl" id="add_m_parnt" style="display: none;">
+<div class=" mt-[32px] max-w-lg mx-auto pl-[24px] pr-[24px]">
+    <h2 class="font-semibold text-[18px] mb-[16px]">Add Money</h2>
+
+  <div class="bg-white p-[24px] rounded-[20px]">
+
+    <form action="">
+      <label class="font-medium text-[16px] text-[#646262]" for="">Select A Bank</label> <br>
+
+          <select id="select_bank" class="border-0 select rounded-[40px] bg-[#f4f5f7] w-[404px] h-[52px] ml-[8px] mt-[12px] mb-[16px] font-light text-[16px] text-[#807c7c] pl-[20px] ">
+          <option disabled selected>Select Bank</option>
+          <option>Sonali Bank PLC</option>
+          <option>Pubali Bank PLC</option>
+          <option>Dutch Bangla Bank</option>
+        </select>
+      <label for=""></label>
+
+
+      <label class="font-medium text-[16px] text-[#706c6c]" for="">Bank Account Number</label> <br>
+
+      <input id="acc_num_11" class="border-0 pl-[20px] pt-[16px] pb-[16px] rounded-[40px] bg-[#f4f5f7] w-[404px] h-[52px] ml-[8px] mt-[12px] mb-[16px] font-light text-[16px] text-[#7a7979]" type="text" placeholder="Enter 11 Digit Account Number">
+
+
+      <label class="font-medium text-[16px] text-[#706c6c]" for="">Amount to Add</label> <br>
+
+      <input id="amount_to_add" class="border-0 pl-[20px] pt-[16px] pb-[16px] rounded-[40px] bg-[#f4f5f7] w-[404px] h-[52px] ml-[8px] mt-[12px] mb-[16px] font-light text-[16px] text-[#7a7979]" type="text" placeholder="Add Amount to withdraw">
+
+
+
+      <label class="font-medium text-[16px] text-[#706c6c]" for="">PIN Number</label> <br>
+
+      <input id="pin_digit" class="border-0 pl-[20px] pt-[16px] pb-[16px] rounded-[40px] bg-[#f4f5f7] w-[404px] h-[52px] ml-[8px] mt-[12px] mb-[16px] font-light text-[16px] text-[#7a7979]" type="text" placeholder="Enter 4 Digit PIN Number">
+      
+
+    <button id="btn_add_money" type="button" class="btn bg-[#0874F2] text-white w-[404px] h-[52px] rounded-[40px] font-semibold text-[20px]">Add Money</button>
+    </form>
+  </div>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+<!-- ******* Cash Out Form -->
+ <div class="formTggl" id="cash_out_prnt" style="display: none;">
+<div class=" mt-[32px] max-w-lg mx-auto pl-[24px] pr-[24px]">
+    <h2 class="font-semibold text-[18px] mb-[16px]">Cash Out </h2>
+
+  <div class="bg-white p-[24px] rounded-[20px]">
+
+    <form action="">
+        
+     <label class="font-medium text-[16px] text-[#706c6c]" for="">Agent Number</label> <br>
+
+      <input id="agnt_num_11" class="border-0 pl-[20px] pt-[16px] pb-[16px] rounded-[40px] bg-[#f4f5f7] w-[404px] h-[52px] ml-[8px] mt-[12px] mb-[16px] font-light text-[16px] text-[#7a7979]" type="text" placeholder="Enter 11 Digit Number">
+
+
+      <label class="font-medium text-[16px] text-[#706c6c]" for="">Amount</label> <br>
+
+      <input id="amount_to_wtdrw" class="border-0 pl-[20px] pt-[16px] pb-[16px] rounded-[40px] bg-[#f4f5f7] w-[404px] h-[52px] ml-[8px] mt-[12px] mb-[16px] font-light text-[16px] text-[#7a7979]" type="text" placeholder="Enter Amount to withdraw">
+
+
+
+      <label class="font-medium text-[16px] text-[#706c6c]" for="">PIN Number</label> <br>
+
+      <input id="pin_digitCO" class="border-0 pl-[20px] pt-[16px] pb-[16px] rounded-[40px] bg-[#f4f5f7] w-[404px] h-[52px] ml-[8px] mt-[12px] mb-[16px] font-light text-[16px] text-[#7a7979]" type="text" placeholder="Enter 4 Digit PIN Number">
+      
+
+    <button id="btn_withdraw_money" type="button" class="btn bg-[#0874F2] text-white w-[404px] h-[52px] rounded-[40px] font-semibold text-[20px] mt-[30px]">Withdraw Money</button>
+
+    </form>
+
+  </div>
+</div>
+</div>
+
+
+
+
+<!-- Transfer Money -->
+ <div class="formTggl" id="transfer_parent" style="display: none;">
+
+  <div class=" mt-[32px] max-w-lg mx-auto pl-[24px] pr-[24px]">
+    <h2 class="font-semibold text-[18px] mb-[16px]">Transfer Money</h2>
+
+  <div class="bg-white p-[24px] rounded-[20px]">
+
+    <form action="">
+        
+     <label class="font-medium text-[16px] text-[#706c6c]" for="">User Account Number</label> <br>
+
+      <input id="userAgnt_num_11" class="border-0 pl-[20px] pt-[16px] pb-[16px] rounded-[40px] bg-[#f4f5f7] w-[404px] h-[52px] ml-[8px] mt-[12px] mb-[16px] font-light text-[16px] text-[#7a7979]" type="text" placeholder="Enter 11 Digit Number">
+
+
+      <label class="font-medium text-[16px] text-[#706c6c]" for="">Amount</label> <br>
+
+      <input id="amount_to_trans" class="border-0 pl-[20px] pt-[16px] pb-[16px] rounded-[40px] bg-[#f4f5f7] w-[404px] h-[52px] ml-[8px] mt-[12px] mb-[16px] font-light text-[16px] text-[#7a7979]" type="text" placeholder="Enter Amount to transfer">
+
+
+
+      <label class="font-medium text-[16px] text-[#706c6c]" for="">PIN Number</label> <br>
+
+      <input id="pin_digitTR" class="border-0 pl-[20px] pt-[16px] pb-[16px] rounded-[40px] bg-[#f4f5f7] w-[404px] h-[52px] ml-[8px] mt-[12px] mb-[16px] font-light text-[16px] text-[#7a7979]" type="text" placeholder="Enter 4 Digit PIN Number">
+      
+
+    <button id="btn_transfer_money" type="button" class="btn bg-[#0874F2] text-white w-[404px] h-[52px] rounded-[40px] font-semibold text-[20px] mt-[30px]">Send Now</button>
+
+    </form>
+
+  </div>
+  </div>
+ </div>
+
+
+ <!-- GET BONUS -->
+ <div class="formTggl" id="GtBns_parent" style="display: none;">
+
+  <div class=" mt-[32px] max-w-lg mx-auto pl-[24px] pr-[24px]">
+    <h2 class="font-semibold text-[18px] mb-[16px]">Get Bonus</h2>
+
+  <div class="bg-white p-[24px] rounded-[20px]">
+
+    <form action="">
+        
+     <!-- <label class="font-medium text-[16px] text-[#706c6c]" for="">User Account Number</label> <br>
+
+      <input id="userAgnt_num_11" class="border-0 pl-[20px] pt-[16px] pb-[16px] rounded-[40px] bg-[#f4f5f7] w-[404px] h-[52px] ml-[8px] mt-[12px] mb-[16px] font-light text-[16px] text-[#7a7979]" type="text" placeholder="Enter 11 Digit Number">
+
+
+      <label class="font-medium text-[16px] text-[#706c6c]" for="">Amount</label> <br>
+
+      <input id="amount_to_trans" class="border-0 pl-[20px] pt-[16px] pb-[16px] rounded-[40px] bg-[#f4f5f7] w-[404px] h-[52px] ml-[8px] mt-[12px] mb-[16px] font-light text-[16px] text-[#7a7979]" type="text" placeholder="Enter Amount to transfer"> -->
+
+
+
+      <label class="font-medium text-[16px] text-[#706c6c]" for="">Enter Bonus Coupon</label> <br>
+
+      <input id="pin_digitGB" class="border-0 pl-[20px] pt-[16px] pb-[16px] rounded-[40px] bg-[#f4f5f7] w-[404px] h-[52px] ml-[8px] mt-[12px] mb-[16px] font-light text-[16px] text-[#7a7979]" type="text" placeholder="Enter your coupon">
+      
+
+    <button id="btn_getBonus" type="button" class="btn bg-[#0874F2] text-white w-[404px] h-[52px] rounded-[40px] font-semibold text-[20px] mt-[30px]">Get Bonus</button>
+
+    </form>
+
+  </div>
+  </div>
+ </div>
+
+
+
+
+ <!-- PAY BILL -->
+ <div class="formTggl" id="pay_parent" style="display: none;" >
+
+  <div class=" mt-[32px] max-w-lg mx-auto pl-[24px] pr-[24px]">
+    <h2 class="font-semibold text-[18px] mb-[16px]">Pay Bill</h2>
+
+  <div class="bg-white p-[24px] rounded-[20px]">
+
+    <form action="">
+        
+     <label class="font-medium text-[16px] text-[#646262]" for="">Select A Pay</label> <br>
+
+          <select id="select_bank" class="border-0 select rounded-[40px] bg-[#f4f5f7] w-[404px] h-[52px] ml-[8px] mt-[12px] mb-[16px] font-light text-[16px] text-[#807c7c] pl-[20px] ">
+          <option disabled selected>Select Bank</option>
+          <option>Sonali Bank PLC</option>
+          <option>Pubali Bank PLC</option>
+          <option>Dutch Bangla Bank</option>
+        </select>
+      <label for=""></label>
+
+
+      <label class="font-medium text-[16px] text-[#706c6c]" for="">Biller Account Number</label> <br>
+
+      <input id="biller_acc" class="border-0 pl-[20px] pt-[16px] pb-[16px] rounded-[40px] bg-[#f4f5f7] w-[404px] h-[52px] ml-[8px] mt-[12px] mb-[16px] font-light text-[16px] text-[#7a7979]" type="text" placeholder="Enter account number">
+
+
+      <label class="font-medium text-[16px] text-[#706c6c]" for="">Amount to Pay</label> <br>
+
+      <input id="pay_amount" class="border-0 pl-[20px] pt-[16px] pb-[16px] rounded-[40px] bg-[#f4f5f7] w-[404px] h-[52px] ml-[8px] mt-[12px] mb-[16px] font-light text-[16px] text-[#7a7979]" type="text" placeholder="Add Amount to Pay">
+
+      <label class="font-medium text-[16px] text-[#706c6c]" for="">PIN Number</label> <br>
+
+      <input id="pin_digitPA" class="border-0 pl-[20px] pt-[16px] pb-[16px] rounded-[40px] bg-[#f4f5f7] w-[404px] h-[52px] ml-[8px] mt-[12px] mb-[16px] font-light text-[16px] text-[#7a7979]" type="text" placeholder="Enter 4 Digit PIN Number">
+      
+
+    <button id="btn_pay" type="button" class="btn bg-[#0874F2] text-white w-[404px] h-[52px] rounded-[40px] font-semibold text-[20px] mt-[30px]">Pay Now</button>
+
+    </form>
+
+  </div>
+  </div>
+ </div>
+
+
+
+
+    
+ <!-- TRANSACTION -->
+  <!-- <div id="trans_container"> -->
+ <div  class="formTggl" id="trans_parent" style="display: none;" >
+
+  <div class=" mt-[32px] max-w-lg mx-auto pl-[24px] pr-[24px]">
+    <div class=" flex justify-between">
+      <h2 class="font-semibold text-[18px] mb-[16px]">Transaction History</h2>
+      <p class="font-normal text-[14px] text-[#999595]">View All</p>
+    </div>
+    
+<div id="trans_list">
+  <!-- <div class="bg-white p-[15px] rounded-[20px] flex justify-between ">
+
+    <div class="flex gap-x-3.5 ">
+      <div class=" border-2 border-gray-50 rounded-full p-2 bg-gray-200">
+      <img src="assets/purse1.png" alt="">
+    </div>
+    <div>
+      <h1 class="font-semibold text-[16px]">shsfsjfbffsdfa</h1>
+      <p class="font-normal text-[12px]">fjskfa</p>
+    </div>
+    </div>
+
+    <i class="fa-solid fa-ellipsis-vertical  pt-[15px]"></i>
+
+  </div> -->
+  </div>
+  
+
+  </div>
+ </div>
+
+
+
+</div>
+
+
+
+<!-- JS FILE -->
+    <script src="home.js"></script>
+</body>
+</html>
